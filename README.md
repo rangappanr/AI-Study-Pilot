@@ -56,3 +56,14 @@ GitHub: [rangappanr](https://github.com/rangappanr)
 ---
 
 ⭐ Developed as an AI Study Planner project.
+
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### AI Study Planner
+![AI Study Planner](screenshots/planner.png)
+
+### Study Schedule
+![Study Schedule](screenshots/schedule.png)
